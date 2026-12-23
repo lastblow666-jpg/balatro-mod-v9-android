@@ -1,0 +1,23 @@
+# Build & signing outputs (never commit keys or APKs)
+*.jks
+*.keystore
+*.apk
+*.aab
+*.exe
+*.bak
+*.love
+*.idsig
+
+# Apktool / temporary build caches
+android/build/
+build/
+__pycache__/
+*.pyc
+.env
+.env.*
+*.log
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store
